@@ -1,0 +1,15 @@
+C:\Users\23350\Music\Desktop\DCIT-318\repos\dcit318-assignment2-11310591\AbstractClassesMethods\bin\Debug\net9.0\AbstractClassesMethods.exe
+C:\Users\23350\Music\Desktop\DCIT-318\repos\dcit318-assignment2-11310591\AbstractClassesMethods\bin\Debug\net9.0\AbstractClassesMethods.deps.json
+C:\Users\23350\Music\Desktop\DCIT-318\repos\dcit318-assignment2-11310591\AbstractClassesMethods\bin\Debug\net9.0\AbstractClassesMethods.runtimeconfig.json
+C:\Users\23350\Music\Desktop\DCIT-318\repos\dcit318-assignment2-11310591\AbstractClassesMethods\bin\Debug\net9.0\AbstractClassesMethods.dll
+C:\Users\23350\Music\Desktop\DCIT-318\repos\dcit318-assignment2-11310591\AbstractClassesMethods\bin\Debug\net9.0\AbstractClassesMethods.pdb
+C:\Users\23350\Music\Desktop\DCIT-318\repos\dcit318-assignment2-11310591\AbstractClassesMethods\obj\Debug\net9.0\AbstractClassesMethods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\23350\Music\Desktop\DCIT-318\repos\dcit318-assignment2-11310591\AbstractClassesMethods\obj\Debug\net9.0\AbstractClassesMethods.AssemblyInfoInputs.cache
+C:\Users\23350\Music\Desktop\DCIT-318\repos\dcit318-assignment2-11310591\AbstractClassesMethods\obj\Debug\net9.0\AbstractClassesMethods.AssemblyInfo.cs
+C:\Users\23350\Music\Desktop\DCIT-318\repos\dcit318-assignment2-11310591\AbstractClassesMethods\obj\Debug\net9.0\AbstractClassesMethods.csproj.CoreCompileInputs.cache
+C:\Users\23350\Music\Desktop\DCIT-318\repos\dcit318-assignment2-11310591\AbstractClassesMethods\obj\Debug\net9.0\AbstractClassesMethods.sourcelink.json
+C:\Users\23350\Music\Desktop\DCIT-318\repos\dcit318-assignment2-11310591\AbstractClassesMethods\obj\Debug\net9.0\AbstractClassesMethods.dll
+C:\Users\23350\Music\Desktop\DCIT-318\repos\dcit318-assignment2-11310591\AbstractClassesMethods\obj\Debug\net9.0\refint\AbstractClassesMethods.dll
+C:\Users\23350\Music\Desktop\DCIT-318\repos\dcit318-assignment2-11310591\AbstractClassesMethods\obj\Debug\net9.0\AbstractClassesMethods.pdb
+C:\Users\23350\Music\Desktop\DCIT-318\repos\dcit318-assignment2-11310591\AbstractClassesMethods\obj\Debug\net9.0\AbstractClassesMethods.genruntimeconfig.cache
+C:\Users\23350\Music\Desktop\DCIT-318\repos\dcit318-assignment2-11310591\AbstractClassesMethods\obj\Debug\net9.0\ref\AbstractClassesMethods.dll
